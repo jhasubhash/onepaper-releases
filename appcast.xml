@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0</title>
+      <pubDate>Sat, 28 Nov 2026 04:14:01 GMT</pubDate>
+      <sparkle:version>58</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0</h3><ul><li>OnePaper 1.0: now on the App Store for iPhone and iPad, as “OnePaper: Notes for Engineers”, alongside the Mac version here</li><li>New privacy policy and support pages at onesyntax.in/onepaper</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0/OnePaper-1.0.dmg" type="application/octet-stream" sparkle:edSignature="/q6nFucche+dGy0vnlO4MqUb9bFOrV1bt58qjtjT80O0AIOl8OWRNU/AVN8yTHo08IXJn7sm+7bMkMjJUnoSBQ==" length="23558087"/>
+    </item>
+    <item>
       <title>Version 0.5.4</title>
       <pubDate>Sat, 28 Nov 2026 03:05:18 GMT</pubDate>
       <sparkle:version>57</sparkle:version>
