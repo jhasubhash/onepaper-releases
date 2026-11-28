@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 0.5.4</title>
+      <pubDate>Sat, 28 Nov 2026 03:05:18 GMT</pubDate>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 0.5.4</h3><ul><li>HTML pages can now save data that lasts: a page&#x27;s own scripts keep it with `onepaper.storage` (the same calls as `localStorage`), and it&#x27;s stored with the page, so it syncs to your other devices and survives closing the page or quitting. Each page sees only its own data, up to 1 MB. Useful for trackers, checklists and dashboards built as HTML pages</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v0.5.4/OnePaper-0.5.4.dmg" type="application/octet-stream" sparkle:edSignature="vkRQyJtypRQDGA9B6kRg+2Zg089NoK+FigDP2hRO4iXlHrHvEg03dJITGXVZjmo7qe+V95gIwSbNtMkARRgaDg==" length="22519491"/>
+    </item>
+    <item>
       <title>Version 0.5.3</title>
       <pubDate>Thu, 19 Nov 2026 10:50:02 GMT</pubDate>
       <sparkle:version>56</sparkle:version>
