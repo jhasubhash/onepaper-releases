@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.2</title>
+      <pubDate>Mon, 30 Nov 2026 16:44:07 GMT</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.2</h3><ul><li>In a folder, its subfolders can be selected like pages: ⌘-click, ⇧-click a range, drag a selection rectangle, or ⌘A; then delete them together with Delete, the selection bar or the right-click menu</li><li>AI agents (MCP) can delete folders: delete_folder moves a folder to the Trash with everything in it, list_trash shows deleted folders, and restore_page brings one back</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.2/OnePaper-1.0.2.dmg" type="application/octet-stream" sparkle:edSignature="5Avgto1p/XXYEcZyPFHP1OXUXVuQ0yMPNcOHlcevxHQFjfohIv31r2Cemj4C/4/lPdz+I5lU66KP5IjnsAe9DA==" length="24309887"/>
+    </item>
+    <item>
       <title>Version 1.0.1</title>
       <pubDate>Mon, 30 Nov 2026 15:28:12 GMT</pubDate>
       <sparkle:version>61</sparkle:version>
