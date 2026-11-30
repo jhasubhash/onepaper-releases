@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.1</title>
+      <pubDate>Mon, 30 Nov 2026 15:28:12 GMT</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.1</h3><ul><li>HTML pages on iPhone: Page Settings opens as a small popover with a clear way out, the page&#x27;s own background reaches the screen&#x27;s edges (no more white frame around dark pages), long words wrap instead of letting the page pan sideways, and the toolbar&#x27;s buttons match the page&#x27;s brightness</li><li>Popovers on iPhone (Page Style, icon pickers, due dates, sync status and more) stay popovers instead of covering the screen</li><li>Exported HTML pages now play their embedded animations on their own, maths fonts included</li><li>The Welcome page covers scenes, animations, runnable code blocks and AI agents (MCP); bring it back any time from Help › Welcome to OnePaper (on iPhone and iPad, Settings › About)</li><li>Settings › Appearance › Sidebar gathers what the sidebar shows; Collections can be hidden from its header too</li><li>On the App Store versions, OnePaper may ask for a rating after you&#x27;ve used it for a while</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.1/OnePaper-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="T02wixhFp6wcIpoyDJh80x+m+j5JEoRH7f0C46Vw/hhkHR4Qx+1x4/87nsZk/CsneQbclAUtexpDVnDoe6dlAQ==" length="24319216"/>
+    </item>
+    <item>
       <title>Version 1.0</title>
       <pubDate>Sat, 28 Nov 2026 04:14:01 GMT</pubDate>
       <sparkle:version>58</sparkle:version>
