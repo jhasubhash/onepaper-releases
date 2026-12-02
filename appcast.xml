@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.6</title>
+      <pubDate>Wed, 02 Dec 2026 18:07:40 GMT</pubDate>
+      <sparkle:version>66</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.6</h3><ul><li>Book pages turn at once: the page beneath is there from the start of a turn, without appearing late or flickering, turning forward or back</li><li>PDFs in Two Pages turn only the spread you&#x27;re reading (both pages no longer fold over together at some sizes)</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.6/OnePaper-1.0.6.dmg" type="application/octet-stream" sparkle:edSignature="lwQTcC9x/YIWtoE/GviFSLKtaE4DCjimjNIhyRq/XpnDOSOtRmjoYpNXjmBTBvQU6lOwsNodGbLAmT29ZYVkCw==" length="25172846"/>
+    </item>
+    <item>
       <title>Version 1.0.5</title>
       <pubDate>Wed, 02 Dec 2026 17:09:48 GMT</pubDate>
       <sparkle:version>65</sparkle:version>
