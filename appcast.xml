@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.4</title>
+      <pubDate>Wed, 02 Dec 2026 16:24:03 GMT</pubDate>
+      <sparkle:version>64</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.4</h3><ul><li>EPUB books: drop one in, or import it, and read it in OnePaper with highlights, underlines and notes that sync, Find in the book, and Ask about it; its text is found by Find in All Pages</li><li>Books and PDFs can be read as two pages side by side, like an open book, and the pages curl over as they turn: click or tap a bottom corner, drag a corner to turn it by hand, or press ← and →</li><li>A book shown as one page scrolls down through it, like a PDF</li><li>Focus mode (⇧⌘S) leaves just the pages in the book and PDF readers, hiding the bars and the window&#x27;s buttons until you point at the top</li><li>Pinching zooms a book in, and when it&#x27;s zoomed in, swiping scrolls rather than turning the page</li><li>Books stay on screen while the window is resized, and are laid out again without flickering when you stop</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.4/OnePaper-1.0.4.dmg" type="application/octet-stream" sparkle:edSignature="R4SbYBo5gzkTdpDOYktVyjbqp9meVQ6fL3UHTyGufVOEfBk6YiGQnzSjNvRHUcJxyohDRPRUWvO9CTB4gFgRDA==" length="24236092"/>
+    </item>
+    <item>
       <title>Version 1.0.3</title>
       <pubDate>Wed, 02 Dec 2026 14:01:48 GMT</pubDate>
       <sparkle:version>63</sparkle:version>
