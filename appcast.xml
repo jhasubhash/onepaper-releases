@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.5</title>
+      <pubDate>Wed, 02 Dec 2026 17:09:48 GMT</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.5</h3><ul><li>Pages turn from any corner, top or bottom, or from anywhere along the page&#x27;s outer edge: click or tap to turn, or drag to curl the page from where you took it</li><li>The turning corners are on the page itself, not the corners of the window</li><li>PDFs in dark mode stay dark while their pages turn</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.5/OnePaper-1.0.5.dmg" type="application/octet-stream" sparkle:edSignature="BkdzKS3jwH8dEnwqxfFgCxUMvymvSSd43rg5ZwOc/8nVB+Vs0iCouozyig8hJ7GNhcI2AOYyuYVC6IPzVf6oCw==" length="25177181"/>
+    </item>
+    <item>
       <title>Version 1.0.4</title>
       <pubDate>Wed, 02 Dec 2026 16:24:03 GMT</pubDate>
       <sparkle:version>64</sparkle:version>
