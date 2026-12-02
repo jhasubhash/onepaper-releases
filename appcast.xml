@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.3</title>
+      <pubDate>Wed, 02 Dec 2026 14:01:48 GMT</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.3</h3><ul><li>The PDF reader&#x27;s sidebar can be made wider or narrower by dragging its edge, and it remembers the width; its Pages, Contents, Notes and Ask tabs no longer run off its edge, showing as icons when it&#x27;s too narrow for their names</li><li>The assistant on HTML pages works with GitHub Copilot CLI and OpenCode on big pages (long scripts and styles are shortened for it), and it sees the text the page is showing now</li><li>On HTML pages, text you select stays selected for the assistant when you click into its chat box</li><li>Back works on scenes, whiteboards and animations opened from a link in the same tab</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.3/OnePaper-1.0.3.dmg" type="application/octet-stream" sparkle:edSignature="zD7el3xoW1Fl54G0KR8CIKNiF6DkW1/OQ41JYf3vYLtJYNZ1DPjJpzWp/EvSkAVX7YM4teRn+e3pUs89jAsgCA==" length="24323025"/>
+    </item>
+    <item>
       <title>Version 1.0.2</title>
       <pubDate>Mon, 30 Nov 2026 16:44:07 GMT</pubDate>
       <sparkle:version>62</sparkle:version>
