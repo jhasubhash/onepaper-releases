@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Thu, 03 Dec 2026 19:41:44 GMT</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.1.0</h3><ul><li>Feeds: follow blogs and newsletters beside Web, with Unread, Starred, Archive, groups, and a Today view of the last two days&#x27; posts</li><li>Newsletters can come straight from a mail account (read-only IMAP); the password stays in your Keychain</li><li>Feeds import and export OPML, refresh on their own, clean up old posts, and have keyboard shortcuts (J/K, O, S, E, U)</li><li>Optional notifications for new posts, per feed</li><li>Settings › Features turns Web, Local Files, Feeds and Books on or off</li><li>Books: shelves for Continue Reading, Up Next and Finished</li><li>Review brings your highlights and notes back one at a time, with a daily reading goal, streak and week</li><li>Import a Kindle &quot;My Clippings.txt&quot; as a page per book</li><li>Book reader: footnotes open in a popup, and typography settings for font, line spacing, margins and alignment</li><li>Bookmarks, a Search pane listing every match, and Back after following a link, in books and PDFs</li><li>Look Up and Translate in the selection bar, and time left in the chapter and the book at your own reading speed</li><li>PDF reader: Recognize Text for scanned PDFs, Trim Margins, link previews, and faster thumbnails with highlights shown</li><li>On iPhone and iPad, a tap on the middle of the page shows or hides the reader&#x27;s bars</li><li>Pages spring back at the first and last page, and VoiceOver announces each page</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.1.0/OnePaper-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="nIL9GBdwpUrR2JLx95kFkywAQ4ZvRu5lyT51IL36mTSn7VnZRc0wu471ZgJMRniVXnX1n/FVw2i/u2XtpSoWAQ==" length="26089347"/>
+    </item>
+    <item>
       <title>Version 1.0.9</title>
       <pubDate>Thu, 03 Dec 2026 12:30:07 GMT</pubDate>
       <sparkle:version>69</sparkle:version>
