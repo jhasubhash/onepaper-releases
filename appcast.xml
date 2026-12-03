@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.0.9</title>
+      <pubDate>Thu, 03 Dec 2026 12:30:07 GMT</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.0.9</h3><ul><li>PDFs in Two Pages turn with a two-finger swipe, on the Mac and with an iPad trackpad</li><li>Turning pages quickly no longer waits for each page to finish turning, in books and PDFs</li><li>In Two Pages, a PDF&#x27;s cover and a last page on its own stay the size of the other pages, on their own side of the spine</li><li>Book pages turn with a swipe again after zooming in and back out</li><li>Dragging a page&#x27;s corner back to a PDF&#x27;s cover works on iPad</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.0.9/OnePaper-1.0.9.dmg" type="application/octet-stream" sparkle:edSignature="8vnvL/ok0icoJOJGdNzscZrsZj+I6ccWqOWc8Vif08VSZ+EdlPswANJt0jvaWUYqa1eM3UxQUGegyDhVaeqFBA==" length="24541855"/>
+    </item>
+    <item>
       <title>Version 1.0.8</title>
       <pubDate>Thu, 03 Dec 2026 03:17:22 GMT</pubDate>
       <sparkle:version>68</sparkle:version>
