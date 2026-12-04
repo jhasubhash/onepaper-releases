@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.3.0</title>
+      <pubDate>Fri, 04 Dec 2026 12:19:47 GMT</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.3.0</h3><h3>Books</h3><ul><li>**Categories.** File books in categories of your own, nested as deep as you like. Books has a list beside the shelves (Library, Categories, Uncategorized); on iPhone, tap the title. A category shows the categories inside it, with a few covers fanned out, and its own books.</li><li>Drag a book onto a category to file it, or use Category in its menu. Drag a category onto another to put it inside, or onto the Categories heading to bring it back to the top. A category stays when it&#x27;s emptied, until you delete it.</li><li>When you add a book (import an EPUB, or Add to Books on a PDF), a bar at the bottom offers to file it straight away.</li><li>A book&#x27;s tooltip shows the folder it lives in, and its menu has Show in that folder.</li><li>New setting: Settings › Features › Books › Show books only in Books keeps books out of folders and All Pages.</li></ul><h3>All Pages</h3><ul><li>Your pages come first. Scenes, whiteboards, animations, PDFs, books and HTML pages each get a row of their own below, with See All.</li><li>Diagrams shown inside a page are no longer listed on their own: the page&#x27;s card counts them instead. Turn this off with Hide Diagrams Shown in Pages.</li><li>A Kind menu by the title shows everything, or just one kind.</li></ul><h3>Also</h3><ul><li>Graph: two-finger scrolling (or a mouse wheel) moves the graph; with ⌘ it zooms.</li><li>Sidebar: the row a right-click menu belongs to is outlined while the menu is open.</li><li>Papers: its menu no longer offers page actions that don&#x27;t apply to it (Duplicate, Move, Export…).</li></ul><p>Update OnePaper on all your devices before filing books in categories: older versions drop a book&#x27;s category when they save it.</p>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.3.0/OnePaper-1.3.0.dmg" type="application/octet-stream" sparkle:edSignature="Pr+3VU/F/hI9jItJM+wLoe3RXfz6wNMTMSNI3AgIXH2Jwh+GhRUjFHwbriD+KPrDbiVDTYFXppJ1LahW8HA+Bg==" length="28466258"/>
+    </item>
+    <item>
       <title>Version 1.2.1</title>
       <pubDate>Fri, 04 Dec 2026 09:04:06 GMT</pubDate>
       <sparkle:version>74</sparkle:version>
