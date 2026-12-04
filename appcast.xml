@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.2.1</title>
+      <pubDate>Fri, 04 Dec 2026 09:04:06 GMT</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.2.1</h3><ul><li>Fixed a crash on iPhone and iPad when iOS woke OnePaper in the background to refresh feeds</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.2.1/OnePaper-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="k01uq9ecyDLaRjticLCLZbMJD9zDCfUrldNBmPLdKI61VHcfIUA7td2DVEYDXvy7ZEL8AzmOmD82XsP2QXixAQ==" length="27465636"/>
+    </item>
+    <item>
       <title>Version 1.2.0</title>
       <pubDate>Fri, 04 Dec 2026 06:19:25 GMT</pubDate>
       <sparkle:version>73</sparkle:version>
