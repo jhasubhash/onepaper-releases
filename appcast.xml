@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Fri, 04 Dec 2026 06:19:25 GMT</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.2.0</h3><ul><li>Collections are now a database: a Relation links rows to rows of another collection (or the same one), and &quot;Show in&quot; lists them back there as Linked From, where you can choose them too</li><li>Rollups count, add up or average a relation&#x27;s rows, or show their earliest or latest date, the share checked, and more</li><li>Formulas work things out from a row&#x27;s properties, with an editor that shows what&#x27;s wrong and a preview as you type</li><li>Calendar view: a collection&#x27;s rows on the days of a date; drag one to another day</li><li>Timeline view: rows as bars from a start to an end date, in lanes; drag to move or resize, zoom by day, week or month, and arrows for what waits on what (red when it starts too early)</li><li>Saved views and filters: tabs for each layout and set of filters a collection keeps</li><li>Settings › General can show the next two weeks of collection dates in Calendar</li><li>Review brings highlights back in a carousel per paper or book</li><li>Feeds: choose how long posts are kept (30 days, 90 days, a year or forever) in Settings › Features; the choice syncs</li><li>Today&#x27;s cards are one height and no longer run into the sidebar, and the Mac sidebar fades under the title bar</li><li>Mac Settings shows all its tabs</li><li>Over MCP: list collections, read their rows and set their values</li><li>Update OnePaper on all your devices before using relations, rollups, formulas or the new views: older versions turn those columns into text, and drop saved views and filters, if they save the collection</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.2.0/OnePaper-1.2.0.dmg" type="application/octet-stream" sparkle:edSignature="OFr6dZ2Mjwc36kMVr2BGMvPqiJAjGCViteZcCF0K86Ylqg/gsVeFP9rgpwBjbXgwXxP68zTI9phZJkdNnbAUDg==" length="27465426"/>
+    </item>
+    <item>
       <title>Version 1.1.2</title>
       <pubDate>Fri, 04 Dec 2026 03:05:18 GMT</pubDate>
       <sparkle:version>72</sparkle:version>
