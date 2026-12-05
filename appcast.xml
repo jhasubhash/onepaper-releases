@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.3.2</title>
+      <pubDate>Sat, 05 Dec 2026 06:06:40 GMT</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.3.2</h3><h3>PDFs</h3><ul><li>In Focus mode, two pages fill the whole height, and a two-finger swipe turns the page again instead of moving it.</li><li>No stray scroll bar under a two-page spread.</li><li>Pages can&#x27;t be pinched smaller than they fit, and a pinch let go close to the fitted size goes back to it, so swipes turn pages straight away.</li></ul><h3>Books</h3><ul><li>Every pinch zooms: on the Mac, the pinch after one that zoomed was ignored.</li><li>Zoomed in, a swipe moves around the page; back at the fitted size, it turns the page.</li><li>Pinching right after turning a page works.</li><li>A pinch no longer makes the book lay itself out again, which made zoomed pages jump.</li><li>The area around a book&#x27;s pages is the same grey as around a PDF&#x27;s, whatever the theme.</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.3.2/OnePaper-1.3.2.dmg" type="application/octet-stream" sparkle:edSignature="EfzDHKGrB704zo1YsWEnjfiJvLhArp7FX1JeYB2puoVkEZYe7GZnqXis/oICWHcvBIdfGOY8DDhdYRWF8XkfDw==" length="27790475"/>
+    </item>
+    <item>
       <title>Version 1.3.1</title>
       <pubDate>Fri, 04 Dec 2026 14:24:51 GMT</pubDate>
       <sparkle:version>76</sparkle:version>
