@@ -5,6 +5,15 @@
     <link>https://github.com/jhasubhash/onepaper-releases</link>
     <language>en</language>
     <item>
+      <title>Version 1.3.3</title>
+      <pubDate>Mon, 07 Dec 2026 04:16:18 GMT</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>OnePaper 1.3.3</h3><h3>Readers</h3><ul><li>The floating assistant now works on PDFs and books too, and knows the page on screen.</li></ul><h3>Shortcuts</h3><ul><li>⌘S shows or hides the sidebar. There is no Save: pages save as they are edited.</li></ul>]]></description>
+      <enclosure url="https://github.com/jhasubhash/onepaper-releases/releases/download/v1.3.3/OnePaper-1.3.3.dmg" type="application/octet-stream" sparkle:edSignature="U4JfiweG7OOi/WXkg/JLkhHPwiFELnzjabHrJ3dmgs1UpVXIYctsWs3e7A+uvCK4a+wna+klxn3fsZwT5eCYBQ==" length="28454433"/>
+    </item>
+    <item>
       <title>Version 1.3.2</title>
       <pubDate>Sat, 05 Dec 2026 06:06:40 GMT</pubDate>
       <sparkle:version>77</sparkle:version>
